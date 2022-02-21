@@ -5,4 +5,4 @@ Use case diagram is showing for the final user the interface of classes how he c
 Here is a weblink for current version:
 https://online.visual-paradigm.com/community/book/usecasetowerdefence-v1zmvtdly
 
-![Untitled.svg](uploads/86be6234b3254c39b58e0992f0e086be/Untitled.svg)
+![UseCaseTowerDefence.svg](uploads/5b3de32ef6bd18fb91b232804988a99b/UseCaseTowerDefence.svg)
