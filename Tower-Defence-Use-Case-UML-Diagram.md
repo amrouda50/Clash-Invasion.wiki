@@ -1,4 +1,4 @@
-#### !Important. Will be extended later after choosing additional features
+#### Important. Will be extended later after choosing additional features
 
 Use case diagram is showing for the final user the interface of classes how he can interact with future application 
 
