@@ -1,0 +1,1 @@
+![UML_Cristea_Andrei__1_.svg](uploads/2f1a621431a0b6b94071309cf6cb40da/UML_Cristea_Andrei__1_.svg)
