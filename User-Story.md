@@ -1,2 +1,2 @@
 Version 1.0 Done by Amina/Omar
-[User_Stories.pdf](uploads/713dbe0f0ae3482dacc659bbc2deb8f8/User_Stories.pdf)
+https://docs.google.com/document/d/1R9fWTdMaA--me_HW2NFFM7yNRGYP_7g8k7KpU_YtrMc/edit?usp=sharing
