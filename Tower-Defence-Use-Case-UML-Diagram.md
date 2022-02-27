@@ -11,3 +11,5 @@ https://online.visual-paradigm.com/community/book/usecasetowerdefence-v1zmvtdly
 
 ### Current Update: 1.1 version
 ![UseCaseTowerDefence__1_.svg](uploads/522217be0a806ca73d1a95d7363361e4/UseCaseTowerDefence__1_.svg)
+
+![UseCaseTowerDefence__2_.svg](uploads/f60bdcbc626ab45231a434b8a62f4a5d/UseCaseTowerDefence__2_.svg)
