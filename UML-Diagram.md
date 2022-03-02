@@ -1,6 +1,7 @@
 # UML Diagram for Tower Defence
 
-## (Link to active UML)[https://online.visual-paradigm.com/community/share/towerdefenceuml-vpd-vf49xtlod]
+## Links
+(Link to active UML)[https://online.visual-paradigm.com/community/share/towerdefenceuml-vpd-vf49xtlod]
 
 ## V1 Versions
 ![274231822_973084206645541_4389429831537217617_n](uploads/05805811e0c56e39d576458f4581f1ee/274231822_973084206645541_4389429831537217617_n.jpg)
