@@ -5,7 +5,7 @@
 
 ## V1.0 Versions
 1. https://szofttech.inf.elte.hu/st-2022/group-3/awesome/-/issues/2#note_23920
-2. ![274231822_973084206645541_4389429831537217617_n](uploads/05805811e0c56e39d576458f4581f1ee/274231822_973084206645541_4389429831537217617_n.jpg)
+2. ![Screenshot_2022-03-02_at_8.26.11](uploads/1f9c84dc56775cf4f65c5380d45a1ac5/Screenshot_2022-03-02_at_8.26.11.png)
 3. ![UML_Cristea_Andrei__1_.svg](uploads/2f1a621431a0b6b94071309cf6cb40da/UML_Cristea_Andrei__1_.svg)
 
 ## V1.1 Version
