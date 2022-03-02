@@ -5,4 +5,4 @@
 ![UML_Cristea_Andrei__1_.svg](uploads/2f1a621431a0b6b94071309cf6cb40da/UML_Cristea_Andrei__1_.svg)
 
 ## V2 Version
-![TowerDefenceUML.svg](uploads/eb19c61303923577ac31e37eaf8ee073/TowerDefenceUML.svg)
+![TowerDefenceUML.vpd](uploads/4996c3a9a6f78b6d70c8cf65a9865864/TowerDefenceUML.vpd.png)
