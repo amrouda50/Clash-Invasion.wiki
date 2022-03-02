@@ -11,4 +11,4 @@
 ![TowerDefenceUML.vpd](uploads/4996c3a9a6f78b6d70c8cf65a9865864/TowerDefenceUML.vpd.png)
 
 ## V1.2 Version
-![TowerDefenceUML.vpd.svg](uploads/8128dab6b55d5d4e527da156a8c6669c/TowerDefenceUML.vpd.svg)
+![TowerDefenceUML.vpd](uploads/083eb9203033f020c20ccd87a12f7b53/TowerDefenceUML.vpd.png)
