@@ -78,3 +78,5 @@ As the recommended team size was 3 to 4 members, there was extra work incurred i
 
 
 Made by [Amina](https://szofttech.inf.elte.hu/qjvad4)
+
+[Software_Technology.docx](uploads/3ebdc18448fb5bec3c4a05e40381472f/Software_Technology.docx)
