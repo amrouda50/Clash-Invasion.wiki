@@ -1,3 +1,2 @@
-## How to create cool UI?
-
+## LibGDX references
 [How to create layouts?](https://github.com/EsotericSoftware/tablelayout)
